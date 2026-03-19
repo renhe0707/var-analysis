@@ -2,7 +2,7 @@
 
 # 投资组合风险管理与VaR分析
 
-**Author 作者**: Robert Ren 
+**Author 作者**: Robert Ren 任禾 
 **Date 日期**: March 2026
 
 ---
