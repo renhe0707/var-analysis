@@ -1,0 +1,165 @@
+{
+  "portfolio_weights": {
+    "CSI300": 0.3,
+    "CSI500": 0.2,
+    "Gold": 0.15,
+    "ChinaBond": 0.25,
+    "SP500": 0.1
+  },
+  "historical_var_95": {
+    "method": "Historical Simulation",
+    "confidence": 0.95,
+    "var_daily": 0.010261267588219948,
+    "cvar_daily": 0.016126348749715805,
+    "var_10day": 0.03244897725923781,
+    "cvar_10day": 0.05099599239131057,
+    "var_threshold": -0.010261267588219948,
+    "n_observations": 1498,
+    "n_exceedances": 75
+  },
+  "historical_var_99": {
+    "method": "Historical Simulation",
+    "confidence": 0.99,
+    "var_daily": 0.016584057519454697,
+    "cvar_daily": 0.029126878733921342,
+    "var_10day": 0.05244339460871902,
+    "cvar_10day": 0.09210727793071291,
+    "var_threshold": -0.016584057519454697,
+    "n_observations": 1498,
+    "n_exceedances": 15
+  },
+  "monte_carlo_var_95": {
+    "method": "Monte Carlo Simulation",
+    "confidence": 0.95,
+    "var_daily": 0.010980502767799997,
+    "cvar_daily": 0.013917886189200385,
+    "var_10day": 0.034723398600030986,
+    "cvar_10day": 0.0440122205728744,
+    "n_simulations": 50000,
+    "horizon_days": 1,
+    "mu": [
+      7.67750782029719e-05,
+      0.00027457568886667143,
+      0.0007872289749789543,
+      0.00016107001975737572,
+      0.0005093147480856981
+    ],
+    "cov_diag": [
+      0.0001406736025752572,
+      0.00018730802373912605,
+      0.00010449862225560204,
+      2.2895864893943905e-07,
+      0.00015197651660997361
+    ]
+  },
+  "monte_carlo_var_99": {
+    "method": "Monte Carlo Simulation",
+    "confidence": 0.99,
+    "var_daily": 0.01568703726686782,
+    "cvar_daily": 0.01808297794565578,
+    "var_10day": 0.04960676750324494,
+    "cvar_10day": 0.05718339718686477,
+    "n_simulations": 50000,
+    "horizon_days": 1,
+    "mu": [
+      7.67750782029719e-05,
+      0.00027457568886667143,
+      0.0007872289749789543,
+      0.00016107001975737572,
+      0.0005093147480856981
+    ],
+    "cov_diag": [
+      0.0001406736025752572,
+      0.00018730802373912605,
+      0.00010449862225560204,
+      2.2895864893943905e-07,
+      0.00015197651660997361
+    ]
+  },
+  "stress_tests": {
+    "COVID Crash 新冠暴跌\n(2020-01 to 2020-03)": {
+      "period": "2020-01-02 → 2020-03-31",
+      "trading_days": 57,
+      "portfolio_return": -0.05063612761188285,
+      "max_drawdown": -0.11227815633011196,
+      "worst_daily_loss": -0.04017924620553349,
+      "asset_returns": {
+        "CSI300": -0.11224784694526302,
+        "CSI500": -0.06050718020774759,
+        "Gold": 0.06539732678190169,
+        "ChinaBond": 0.02261320701516878,
+        "SP500": -0.17183098591549317
+      }
+    },
+    "Fed Hike Cycle 加息周期\n(2022-01 to 2022-10)": {
+      "period": "2022-01-04 → 2022-10-31",
+      "trading_days": 197,
+      "portfolio_return": -0.13301594809177741,
+      "max_drawdown": -0.13266292280615488,
+      "worst_daily_loss": -0.03246738374639945,
+      "asset_returns": {
+        "CSI300": -0.28979003596896535,
+        "CSI500": -0.21092616245889573,
+        "Gold": 0.047906914537915624,
+        "ChinaBond": 0.03659236832489299,
+        "SP500": -0.08333333333333304
+      }
+    },
+    "China Bear 中国熊市\n(2023-01 to 2024-01)": {
+      "period": "2023-01-03 → 2024-01-31",
+      "trading_days": 264,
+      "portfolio_return": -0.03544487867223112,
+      "max_drawdown": -0.09293789370294003,
+      "worst_daily_loss": -0.013698845080803077,
+      "asset_returns": {
+        "CSI300": -0.16950999966422386,
+        "CSI500": -0.19907851860440862,
+        "Gold": 0.16933421033399054,
+        "ChinaBond": 0.04815878293285003,
+        "SP500": 0.33386454183266956
+      }
+    }
+  },
+  "hypothetical_stress": {
+    "Equities -30%,\nBonds +5%": {
+      "shocks": {
+        "CSI300": -0.3,
+        "CSI500": -0.3,
+        "Gold": 0.1,
+        "ChinaBond": 0.05,
+        "SP500": -0.3
+      },
+      "portfolio_return": -0.1525
+    },
+    "Rate Shock:\nBonds -10%": {
+      "shocks": {
+        "CSI300": -0.05,
+        "CSI500": -0.05,
+        "Gold": 0.05,
+        "ChinaBond": -0.1,
+        "SP500": -0.05
+      },
+      "portfolio_return": -0.0475
+    },
+    "USD Crash:\nGold +20%": {
+      "shocks": {
+        "CSI300": 0.05,
+        "CSI500": 0.05,
+        "Gold": 0.2,
+        "ChinaBond": 0.02,
+        "SP500": -0.15
+      },
+      "portfolio_return": 0.045
+    },
+    "Black Swan:\nAll -20%": {
+      "shocks": {
+        "CSI300": -0.2,
+        "CSI500": -0.25,
+        "Gold": -0.1,
+        "ChinaBond": -0.05,
+        "SP500": -0.2
+      },
+      "portfolio_return": -0.1575
+    }
+  }
+}
