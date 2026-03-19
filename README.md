@@ -2,7 +2,7 @@
 
 # 投资组合风险管理与VaR分析
 
-**Author 作者**: Robert Ren (任禾) | Purdue University  
+**Author 作者**: Robert Ren 
 **Date 日期**: March 2026
 
 ---
@@ -132,10 +132,6 @@ Historical simulation captures real-world fat tails (kurtosis = 7.19 vs normal =
 
 All data fetched via [AKShare](https://github.com/akfamily/akshare) (free, no API key required).
 
-## License
-
-MIT
-
 ## Author
 
-Robert Ren (任禾) — Purdue University, B.S. Applied Statistics & Actuarial Science
+Robert Ren — Purdue University, B.S. Applied Statistics
